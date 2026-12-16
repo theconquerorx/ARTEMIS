@@ -1,0 +1,19 @@
+{
+  "name": "artemis",
+  "version": "1.0.0",
+  "description": "ARTEMIS — Modular Multipurpose Discord Bot",
+  "main": "src/bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "node --watch src/bot.js",
+    "sync": "node src/handlers/sync.js",
+    "db:reset": "rm -f db/*/*.db db/*/*.db-wal db/*/*.db-shm"
+  },
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "sqlite",
+    "esm"
+  ]
+}
